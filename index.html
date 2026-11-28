@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="從師生信任、日常互助到活動淬鍊，打造有溫度、有向心力的班級共同體。">
+  <title>班級經營關鍵力：凝聚情感的連結力</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="decorations.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <header class="hero" id="top">
+    <div class="floating-hearts" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <nav class="nav shell" aria-label="主要導覽">
+      <a class="brand" href="#top" aria-label="回到首頁"><span>釧</span><b>班級經營關鍵力</b></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">選單</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#account">情感帳戶</a><a href="#keys">三把鑰匙</a><a href="#reply-toolbox">溝通工具箱</a><a href="#events">活動淬鍊</a><a href="#action">帶走行動</a>
+      </div>
+    </nav>
+    <div class="hero-grid shell">
+      <div class="hero-copy">
+        <p class="eyebrow">THE POWER OF CONNECTION</p>
+        <h1>班級經營關鍵力<br><em>凝聚情感的連結力</em></h1>
+        <p class="lead">從「規矩控管」走向「關係連結」，讓每一位孩子被看見，讓每一次相處都成為班級凝聚力的養分。</p>
+        <a class="primary-button" href="#keys">開啟三把關鍵鑰匙</a>
+      </div>
+      <div class="portrait-wrap" aria-label="佳釧老師人物主視覺">
+        <span class="portrait-ring"></span>
+        <img src="assets/sunny-portrait.png" alt="佳釧老師的彩色 Q 版人物圖像">
+        <p>關係，是班級裡最溫柔也最堅定的力量。</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section intro">
+      <div class="shell narrow">
+        <p class="section-kicker">FROM RULES TO RELATIONSHIPS</p>
+        <h2>有關係，管教更順利</h2>
+        <blockquote>「沒有關係的規定，只會帶來抗拒；有關係的規定，才會產生自律。」</blockquote>
+        <p>班規不是沒有用，而是必須建立在信任之上。平時存進情感帳戶的每一次看見、傾聽與肯定，都會在衝突或壓力來臨時，成為彼此願意靠近的理由。</p>
+      </div>
+    </section>
+
+    <section class="section account-section" id="account">
+      <div class="shell">
+        <div class="section-heading"><div><p class="section-kicker">EMOTIONAL BANK ACCOUNT</p><h2>把關係，存進情感帳戶</h2></div><p>點選一枚金幣，看看日常小行動如何累積信任。全部投入後，會解鎖一則班級提醒。</p></div>
+        <div class="account-game">
+          <div class="coin-panel" aria-label="可投入的關係金幣">
+            <button class="coin" data-value="叫出名字"><span>叫出<br>名字</span></button>
+            <button class="coin" data-value="眼神接觸"><span>眼神<br>接觸</span></button>
+            <button class="coin" data-value="具體讚美"><span>具體<br>讚美</span></button>
+            <button class="coin" data-value="耐心傾聽"><span>耐心<br>傾聽</span></button>
+            <button class="coin" data-value="修復關係"><span>修復<br>關係</span></button>
+            <button class="coin" data-value="說聲感謝"><span>說聲<br>感謝</span></button>
+            <button class="coin" data-value="微笑問候"><span>微笑<br>問候</span></button>
+            <button class="coin" data-value="記住喜好"><span>記住<br>喜好</span></button>
+            <button class="coin" data-value="肯定努力"><span>肯定<br>努力</span></button>
+            <button class="coin" data-value="主動關心"><span>主動<br>關心</span></button>
+            <button class="coin" data-value="接住情緒"><span>接住<br>情緒</span></button>
+            <button class="coin" data-value="說到做到"><span>說到<br>做到</span></button>
+          </div>
+          <div class="bank-panel" aria-live="polite">
+            <div class="jar"><div class="jar-coins" id="jar-coins"></div><span class="jar-label">TRUST</span></div>
+            <p id="account-status">情感餘額：<strong>0</strong>／12</p>
+            <p class="unlock" id="unlock" hidden>信任不是一次建立，而是一次次被看見的累積。</p>
+            <button class="text-button" id="reset-coins" type="button">重新存入</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section keys-section" id="keys">
+      <div class="shell">
+        <div class="section-heading"><div><p class="section-kicker">THREE KEYS</p><h2>打開班級凝聚力的三把鑰匙</h2></div><p>先安頓孩子的心，再把個人黏成團隊，最後讓共同經驗淬鍊出向心力。</p></div>
+        <div class="key-grid">
+          <article class="key-card"><div class="key-number">KEY 01</div><p class="tag">師生連結</p><h3>看見每一個「你」</h3><p>老師先與孩子建立信任，成為班級情感的定海神針。</p><ul><li><b>門口儀式：</b>擊掌、眼神接觸、叫出名字，加上一句具體觀察。</li><li><b>讚美公式：</b>從空泛評價改為「事實＋影響」。</li><li><b>關係修復：</b>管教行為，也讓孩子知道自己仍被喜歡。</li></ul><aside class="adler-key"><strong>阿德勒觀點</strong><p>用具體鼓勵讓孩子看見自己的努力；接住情緒，也清楚守住行為界線。</p></aside><div class="takeaway">先被老師看見，孩子才有安全感與同學連結。</div></article>
+          <article class="key-card"><div class="key-number">KEY 02</div><p class="tag">日常生生連結</p><h3>把「我」變成「我們」</h3><p>在沒有比賽壓力的日常裡，用微小儀式為團隊存好情感本錢。</p><ul><li><b>交流連結，認識彼此：</b>透過分享與對話，多了解一點同學。<br>實例：<a href="https://sunnyteaching680228.blogspot.com/2026/09/blog-post.html" target="_blank" rel="noopener noreferrer">認識你真好</a></li><li><b>感謝時刻：</b>說出同學今天帶來的具體幫助。</li><li><b>共同集點：</b>全班一起累積，練習提醒而非指責。</li></ul><aside class="adler-key"><strong>阿德勒觀點</strong><p>少一點同儕比較，多一點水平合作。透過共同集點、感謝時刻或班級任務，讓孩子感受到自己的貢獻。</p></aside><div class="takeaway">凝聚力不是活動當天才出現，而是平日一點一滴長出來。</div></article>
+          <article class="key-card"><div class="key-number">KEY 03</div><p class="tag">活動淬鍊連結</p><h3>在共同目標中煉出「向心力」</h3><p>把大型活動視為壓力測試與情感催化劑，依活動性質與年段細膩引導。</p><ul><li><b>先定義價值：</b>努力、互助與承擔，比名次更值得記住。</li><li><b>讓人人有角色：</b>每個孩子都能說「這件事有我的一份」。</li><li><b>賽後定調：</b>老師第一時間肯定勇氣、合作與復原力。</li></ul><aside class="adler-key"><strong>阿德勒觀點</strong><p>讓每個孩子都有參與角色；接力失誤時互相支持，競賽前一起陪練，在共同經驗中培養共同體感覺。</p></aside><div class="takeaway">共同完成一件事，會把「同班」變成真正的「我們」。</div></article>
+        </div>
+        <div class="memory-photos key-photo-gallery" aria-label="三把鑰匙的班級實例">
+          <figure class="memory-photo">
+            <a href="assets/keys-year-character.jpg" target="_blank" rel="noopener noreferrer" aria-label="放大：年度代表字"><img src="assets/keys-year-character.jpg" loading="lazy" alt="以彩色圖案和文字回顧過去一年、展望新一年的學習單"></a>
+            <figcaption><strong>年度代表字</strong></figcaption>
+          </figure>
+          <figure class="memory-photo">
+            <a href="assets/keys-class-wishes.jpg" target="_blank" rel="noopener noreferrer" aria-label="放大：班級希望樹"><img src="assets/keys-class-wishes.jpg" loading="lazy" alt="以聖誕樹和禮物圖案呈現班級共同回憶的黑板"></a>
+            <figcaption><strong>班級希望樹</strong></figcaption>
+          </figure>
+          <figure class="memory-photo">
+            <a href="assets/keys-class-display.jpg" target="_blank" rel="noopener noreferrer" aria-label="放大：教室共作展示"><img src="assets/keys-class-display.jpg" loading="lazy" alt="黑板上展示孩子共同製作的時間佳句"></a>
+            <figcaption><strong>教室共作展示</strong></figcaption>
+          </figure>
+        </div>
+        <section class="memory-block reply-toolbox" id="adler-connection" aria-labelledby="adler-heading">
+          <h2 id="adler-heading">阿德勒看情感連結</h2>
+          <p>「共同體感覺」是覺得自己是團體的一部分，願意與他人合作並為團體做出貢獻。回到教室，可以從歸屬感、貢獻感與勇氣三個面向理解。</p>
+          <div class="key-grid">
+            <article class="key-card">
+              <p class="tag">被看見與安全感</p>
+              <h3>歸屬感 <small lang="en">Belonging</small></h3>
+              <p>「我在這個班級有位置，就算我不完美，大家還是接納我。」</p>
+            </article>
+            <article class="key-card">
+              <p class="tag">無可替代的價值感</p>
+              <h3>貢獻感 <small lang="en">Contribution</small></h3>
+              <p>「我有能力幫助別人，班上需要我。」當孩子有機會做出貢獻，也有機會成為一起解決問題的人。</p>
+            </article>
+            <article class="key-card">
+              <p class="tag">面對挫敗與合作的底氣</p>
+              <h3>勇氣 <small lang="en">Courage</small></h3>
+              <p>「就算出錯，我也可以再試一次。」老師的鼓勵能幫助孩子在挫敗後重新嘗試。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="memory-block reply-toolbox" id="reply-toolbox" aria-labelledby="reply-heading">
+          <h2 id="reply-heading">「好好回話」師生溝通工具箱</h2>
+          <p>當老師能穩定接住孩子的情緒並清晰表達界線，孩子也會跟著學會如何好好說話。</p>
+          <h3>三個萬用句型</h3>
+          <div class="key-grid">
+            <article class="key-card">
+              <p class="tag">SEL｜自我覺察與管理</p>
+              <h4>情緒降溫</h4>
+              <p><strong>看見情緒 ＋ 給予空間</strong></p>
+              <blockquote>「老師看到你現在很＿＿＿（情緒命名），我們先＿＿＿（降溫動作），等一下再一起解決。」</blockquote>
+              <div class="takeaway">先處理心情，再處理事情。</div>
+            </article>
+            <article class="key-card">
+              <p class="tag">SEL｜社會覺察與負責決定</p>
+              <h4>溫和堅定</h4>
+              <p><strong>同理需求 ＋ 守住界線</strong></p>
+              <blockquote>「我知道你很想＿＿＿（同理需求），不過現在是＿＿＿時間，我們需要＿＿＿（明確規範／選擇）。」</blockquote>
+              <div class="takeaway">接納感受，平穩而清楚地說出行為界線。</div>
+            </article>
+            <article class="key-card">
+              <p class="tag">SEL｜人際技巧與問題解決</p>
+              <h4>賦能引導</h4>
+              <p><strong>客觀事實 ＋ 邀請思考</strong></p>
+              <blockquote>「剛剛發生了＿＿＿（客觀描述不貼標籤），你覺得現在可以怎麼做，對大家都比較好？」</blockquote>
+              <div class="takeaway">讓孩子參與解決問題，練習做負責任的決定。</div>
+            </article>
+          </div>
+          <h3>五個教室情境範例</h3>
+          <details class="reply-example" open>
+            <summary>情境 1｜鐘聲響了，全班還靜不下來</summary>
+            <div class="panel-columns">
+              <div><h4>容易踩雷的說法</h4><p>「你們講夠了沒有？每天都這樣，到底要我講幾次？」</p></div>
+              <div><h4>好好回話｜溫和堅定</h4><p>「我知道下課的遊戲很好玩，大家還意猶未盡。不過現在鐘聲響了，是我們的學習時間，請大家把桌面收乾淨，眼睛看老師。」</p></div>
+            </div>
+            <div class="takeaway">先同理孩子還想玩的心情，再說出此刻要做的事。</div>
+          </details>
+          <details class="reply-example">
+            <summary>情境 2｜孩子跑來告狀</summary>
+            <div class="panel-columns">
+              <div><h4>容易踩雷的說法</h4><p>「又是你！你怎麼天天都在告狀？你不會自己解決嗎？」</p></div>
+              <div><h4>好好回話｜賦能引導</h4><p>「聽起來你覺得很委屈，因為他拿了你的橡皮擦沒有問你。那你希望他怎麼做，你要告訴他：我覺得……希望你……」</p></div>
+            </div>
+            <div class="takeaway">接住孩子的求助，再邀請他想一個可行的做法。</div>
+          </details>
+          <details class="reply-example">
+            <summary>情境 3｜作業沒寫或忘記帶學用品</summary>
+            <div class="panel-columns">
+              <div><h4>容易踩雷的說法</h4><p>「你又沒帶？你腦袋到底裝什麼？每次都這樣隨便！」</p></div>
+              <div><h4>好好回話｜賦能引導</h4><p>「老師發現你今天聯絡簿和習作都沒帶。這已經是這週第二次了，你覺得是什麼原因讓你忘記？你覺得有什麼方法可以幫助自己記得？」（如果想不出來，老師提供選項。）</p></div>
+            </div>
+            <div class="takeaway">說出觀察到的事實，和孩子一起找方法。</div>
+          </details>
+          <details class="reply-example">
+            <summary>情境 4｜比賽輸了或被誤會，孩子哭了或摔東西</summary>
+            <div class="panel-columns">
+              <div><h4>容易踩雷的說法</h4><p>「哭什麼哭！有什麼好氣的？輸不起就不要玩！」</p></div>
+              <div><h4>好好回話｜情緒降溫</h4><p>「老師看到你握緊拳頭、眼淚掉下來，你現在一定覺得非常不甘心、很生氣。我們先到旁邊的冷靜區喝口水、深呼吸三次，等你的心慢慢平靜下來，老師再陪你聊聊。」</p></div>
+            </div>
+            <div class="takeaway">若孩子正在摔東西，先確保現場安全，再給孩子時間降溫。</div>
+          </details>
+          <details class="reply-example">
+            <summary>情境 5｜高年級孩子頂嘴、翻白眼或當眾挑戰</summary>
+            <div class="panel-columns">
+              <div><h4>容易踩雷的說法</h4><p>「你這是什麼態度？跟老師講話可以這樣翻白眼嗎？去後面罰站！」</p></div>
+              <div><h4>好好回話｜情緒降溫 ＋ 溫和堅定</h4><p>「我看得出來你對這個規定很不服氣，現在也很有情緒。但我們現在正在上課，不能耽誤全班的時間。下課後你到走廊找老師，我想聽聽你的想法。」</p></div>
+            </div>
+            <div class="takeaway">守住上課界線，保留孩子的面子，約在課後私下談。</div>
+          </details>
+          <div class="reply-example"><h3>兩人一組，開口練習</h3><p>選情境 4 或情境 5，一人演學生，一人演老師。把「好好回話」唸出來，再交換角色，說說哪一句讓你感到被理解、哪一句把界線說清楚了。</p></div>
+          <h2 id="peer-dialogue-toolbox">「好好對話」生生溝通工具箱</h2>
+          <h3>和同學好好說話的三個萬用句型</h3>
+          <div class="key-grid">
+            <article class="key-card">
+              <h4>說出我的感受</h4>
+              <p><strong>剛才＿＿＿的時候，我覺得＿＿＿，我希望你＿＿＿。</strong></p>
+              <p>「剛才你沒問就拿了我的籃球，我有點不舒服。我希望你下次先問我。」</p>
+            </article>
+            <article class="key-card">
+              <h4>聽聽你的想法</h4>
+              <p><strong>你剛才是怎麼想的？我聽到你說＿＿＿，我有理解對嗎？</strong></p>
+              <p>「我聽到你說，你以為那是大家都能用的籃球，我有理解對嗎？」</p>
+            </article>
+            <article class="key-card">
+              <h4>一起想個辦法</h4>
+              <p><strong>我想到一個方法＿＿＿。你覺得可以嗎？還是我們可以＿＿＿？</strong></p>
+              <p>「我想到一個方法：要借東西就先問。你覺得可以嗎？還是你也可以自己準備一顆籃球？」</p>
+            </article>
+          </div>
+          <section class="reply-example reply-practice" aria-labelledby="reply-practice-heading">
+            <h3 id="reply-practice-heading">從情緒到和解</h3>
+            <div class="peer-walk" id="peer-walk">
+              <div class="peer-perspectives">
+                <div><strong>「可惡的他」</strong><p>如果換成他的角度，他看到什麼？可能有什麼感受？</p></div>
+                <div><strong>「可憐的我」</strong><p>我看到什麼？我覺得怎麼樣？我希望他知道什麼？</p></div>
+              </div>
+              <div class="peer-track">
+                <span class="peer-person peer-left"><svg viewBox="0 0 44 56" aria-hidden="true"><circle cx="22" cy="10" r="7"/><path d="M22 20v18m-13-10 13-8 13 8M22 38l-10 14m10-14 10 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></span>
+                <strong class="peer-goal" id="peer-goal" hidden>同理、和解</strong>
+                <span class="peer-person peer-right"><svg viewBox="0 0 44 56" aria-hidden="true"><circle cx="22" cy="10" r="7"/><path d="M22 20v18m-13-10 13-8 13 8M22 38l-10 14m10-14 10 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></span>
+              </div>
+              <form id="peer-method-form">
+                <label for="peer-method">我們可以試什麼方法？</label>
+                <div class="peer-controls">
+                  <input id="peer-method" maxlength="80" list="peer-method-suggestions" placeholder="輸入或選一個方法" required>
+                  <datalist id="peer-method-suggestions">
+                    <option value="先深呼吸，讓自己平靜">
+                    <option value="輪流說出各自的感受">
+                    <option value="聽完對方，再一起商量">
+                  </datalist>
+                  <button type="submit" class="primary-button">加入方法</button>
+                  <button type="reset">重新開始</button>
+                </div>
+              </form>
+              <ol id="peer-methods" aria-label="已加入的方法"></ol>
+              <p id="peer-progress" role="status">每加入一個方法，兩個小人就各走一步。試著一起想 3 個方法。</p>
+            </div>
+            <div class="peer-principle-layout">
+            <div>
+            <h4>處理衝突的四項原則</h4>
+            <ol class="reply-principles">
+              <li>對事不對人</li>
+              <li>若人情緒不佳，先關心人，再處理事</li>
+              <li>一事不二罰</li>
+              <li>今日事，今日談</li>
+            </ol>
+            </div>
+            <a class="memory-story-image" href="assets/peer-dialogue-blackboard.png" target="_blank" rel="noopener noreferrer" aria-label="放大查看生生溝通黑板原圖">
+              <img src="assets/peer-dialogue-blackboard.png" loading="lazy" alt="黑板原圖：左側可惡的他、右側可憐的我，雙方從照顧情緒走向同理與和解。">
+            </a>
+            </div>
+          </section>
+        </section>
+      </div>
+    </section>
+
+    <section class="section events-section" id="events">
+      <div class="shell">
+        <div class="section-heading"><div><p class="section-kicker">SHARED EXPERIENCES</p><h2>活動不同，連結的帶法也不同</h2></div><p>選擇活動類型，快速查看常見危機與教師引導重點。</p></div>
+        <div class="event-tabs" role="tablist" aria-label="活動類型">
+          <button role="tab" aria-selected="true" aria-controls="festival" id="tab-festival">節慶活動</button>
+          <button role="tab" aria-selected="false" aria-controls="relay" id="tab-relay" tabindex="-1">大隊接力</button>
+          <button role="tab" aria-selected="false" aria-controls="language" id="tab-language" tabindex="-1">語文競賽</button>
+          <button role="tab" aria-selected="false" aria-controls="star" id="tab-star" tabindex="-1">均一星空賽</button>
+          <button role="tab" aria-selected="false" aria-controls="song" id="tab-song" tabindex="-1">英語歌謠比賽</button>
+          <button role="tab" aria-selected="false" aria-controls="parent-day" id="tab-parent-day" tabindex="-1">家長日活動</button>
+        </div>
+        <div class="event-panel" role="tabpanel" id="festival" aria-labelledby="tab-festival">
+          <p class="tag">輕鬆、重參與感</p>
+          <h3>賦予每個人無可替代的角色</h3>
+          <div class="panel-columns">
+            <div><h4>常見危機</h4><p>少數人忙碌、多數人放空，最後只剩吃喝玩樂，沒有留下團隊感。</p></div>
+            <div><h4>引導重點</h4><p>邀請孩子透過對話交流，一起商量怎麼參與。活動後用合照和回顧，分享彼此印象最深的時刻，把共同經歷留下來。</p></div>
+          </div>
+          <h4>活動實例</h4>
+          <ul>
+            <li><a href="https://sunnyteaching680228.blogspot.com/2025/10/blog-post.html" target="_blank" rel="noopener noreferrer">中秋節活動～月餅分享會</a></li>
+            <li><a href="https://sunnyteaching680228.blogspot.com/2025/10/blog-post_20.html" target="_blank" rel="noopener noreferrer">萬聖節活動～「藏書怪出沒！」</a></li>
+            <li><a href="https://sunnyteaching680228.blogspot.com/2017/10/blog-post.html" target="_blank" rel="noopener noreferrer">萬聖節活動～土司妖怪</a></li>
+            <li><a href="https://share.gemini.google/5Qtrib9Ukkys" target="_blank" rel="noopener noreferrer">聖誕節倒數日曆</a></li>
+          </ul>
+          <div class="takeaway">讓每個孩子都能說：「這件事有我的一份。」</div>
+          <div class="memory-photos key-photo-gallery festival-gallery" data-event-gallery>
+            <figure class="memory-photo">
+              <a href="assets/festival-christmas.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/festival-christmas.jpg" loading="lazy" alt="教室黑板上的聖誕剪紙與閱讀展示"></a>
+              <figcaption><strong>聖誕節教室布置</strong></figcaption>
+            </figure>
+            <figure class="memory-photo">
+              <a href="assets/festival-book-exchange.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/festival-book-exchange.jpg" loading="lazy" alt="臉部已遮蔽的學生拿著好書交換活動的禮袋"></a>
+              <figcaption><strong>好書換換愛活動</strong></figcaption>
+            </figure>
+            <figure class="memory-photo"><a href="assets/festival-cards-safe.jpg" data-event-photo><img src="assets/festival-cards-safe.jpg" loading="lazy" alt="畫著聖誕樹和雪人的手作卡片"></a><figcaption><strong>聖誕小卡～道謝、道歉、道愛</strong></figcaption></figure>
+            <figure class="memory-photo"><a href="assets/festival-group-smiles-v2.jpg" data-event-photo><img src="assets/festival-group-smiles-v2.jpg" loading="lazy" alt="以笑臉圖案遮住學生臉部的教室活動合照"></a><figcaption><strong>節慶活動合照</strong></figcaption></figure>
+          </div>
+        </div>
+        <div class="event-panel" role="tabpanel" id="relay" aria-labelledby="tab-relay" hidden><p class="tag">高張力、勝負立見</p><h3>事前預防針＋過程歸因引導</h3><div class="panel-columns"><div><h4>常見危機</h4><p>掉棒或跑慢的孩子被責怪、排擠，勝負壓力反而讓班級分裂。</p></div><div><h4>引導重點</h4><p>賽前先演練「如果有人掉棒，我們怎麼做」；用棒次與技巧討論取代抱怨；賽後第一個肯定最努力或跌倒再站起來的孩子。</p></div></div><div class="takeaway">比賽會結束，老師定調的班級價值會留下。</div>
+          <div class="memory-photos key-photo-gallery relay-gallery" data-event-gallery>
+            <figure class="memory-photo"><a href="assets/relay-track-safe.jpg" data-event-photo><img src="assets/relay-track-safe.jpg" loading="lazy" alt="已遮蔽人臉的跑道接力照片"></a><figcaption><strong>大隊接力</strong></figcaption></figure>
+            <figure class="memory-photo"><a href="assets/relay-class-reflection.jpg" data-event-photo><img src="assets/relay-class-reflection.jpg" loading="lazy" alt="黑板上記錄孩子對接力練習和團隊合作的想法"></a><figcaption><strong>接力練習後的班級對話</strong></figcaption></figure>
+            <figure class="memory-photo"><a href="assets/life-exclamation.png" data-event-photo><img src="assets/life-exclamation.png" loading="lazy" alt="寫給大隊接力破紀錄的孩子，肯定全班練習與默契的文字"></a><figcaption><strong>人生的驚嘆號</strong></figcaption></figure>
+          </div>
+        </div>
+        <div class="event-panel" role="tabpanel" id="language" aria-labelledby="tab-language" hidden><p class="tag">個人出賽、孤單感重</p><h3>把「個人賽」變成「全班的榮耀」</h3><div class="panel-columns"><div><h4>常見危機</h4><p>選手承受練習與比賽壓力，其他同學卻覺得與自己無關。</p></div><div><h4>引導重點</h4><p>讓全班成為智囊團與陪練員，以「兩個優點＋一個建議」回饋；比賽前集體賦能，賽後肯定代表全班站上台的勇氣。</p></div></div><div class="takeaway">不是「他去比賽」，而是「我們陪他一起走上台」。</div></div>
+
+        <div class="event-panel" role="tabpanel" id="star" aria-labelledby="tab-star" hidden>
+          <p class="tag">共同目標、尊重選擇</p>
+          <h3>看見彼此的貢獻</h3>
+          <div class="panel-columns">
+            <div><h4>全體參加</h4><p>全班一起認識任務，再依各自的步調練習。回顧時，請孩子說出同學在哪裡幫了忙。</p></div>
+            <div><h4>自由參加</h4><p>讓有意願的孩子自主加入。想支持同學的人可以分享解題方法或加油，也尊重選擇不參加的孩子。</p></div>
+          </div>
+          <h4>在比賽中練習合作</h4>
+          <ol>
+            <li><strong>練習換位思考，建立公平的團體規範。</strong>先聽聽每位同學的想法與困難，再一起約定怎麼參與、怎麼互相支持。</li>
+            <li><strong>為自己的選擇與團隊榮譽做負責任的決定。</strong>想清楚自己能承諾什麼，答應的事盡力做到，遇到困難也主動和同學商量。</li>
+            <li><strong>在團隊衝突中進行協商。</strong>先輪流說出在意的事，再一起找出大家都能接受的做法。</li>
+          </ol>
+          <div class="takeaway">看見每一份貢獻，尊重每個人的參與步調，也不用點數或名次向同學施壓。</div>
+          <div class="memory-photos key-photo-gallery" data-event-gallery>
+            <figure class="memory-photo">
+              <a href="assets/star-message-original.jpg"><img src="assets/star-message-original.jpg" loading="lazy" alt="分享參賽孩子學習進展的訊息"></a>
+              <figcaption><strong>賽程中的鼓勵</strong></figcaption>
+            </figure>
+            <figure class="memory-photo">
+              <a href="assets/star-progress-original.jpg"><img src="assets/star-progress-original.jpg" loading="lazy" alt="記錄小組參與和進展的訊息"></a>
+              <figcaption><strong>看見小組的努力</strong></figcaption>
+            </figure>
+            <figure class="memory-photo">
+              <a href="assets/star-ranking-original.jpg"><img src="assets/star-ranking-original.jpg" loading="lazy" alt="均一星空賽總排行榜"></a>
+              <figcaption><strong>賽事成果紀錄</strong></figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="event-panel" role="tabpanel" id="song" aria-labelledby="tab-song" hidden>
+          <p class="tag">分工合作、修正細節</p>
+          <h3>把每個人的努力合成一場整齊的演出</h3>
+          <div class="panel-columns">
+            <div><h4>分工與整齊一致</h4><p>分組留意發音、節拍、動作和隊形，先把各自負責的細節練好，再一起合練。</p></div>
+            <div><h4>看見缺點是為了修正</h4><p>一起看排練片段，找出下一次能調整的地方。例如「副歌第一拍，我們一起舉手」，把回饋說成全組能練習的動作。</p></div>
+          </div>
+          <div class="takeaway">團隊活動的連結來自合作。發現缺點是為了一起修正、一起進步，而不是批評同學。</div>
+          <div class="memory-photos key-photo-gallery" data-event-gallery>
+            <figure class="memory-photo">
+              <a href="assets/song-stage-smiles.jpg"><img src="assets/song-stage-smiles.jpg" loading="lazy" alt="以笑臉圖案遮住臉部的學生在舞台上合唱並做一致的動作"></a>
+              <figcaption><strong>英語歌謠舞台演出</strong></figcaption>
+            </figure>
+            <figure class="memory-photo">
+              <a href="assets/song-feedback-original.jpg"><img src="assets/song-feedback-original.jpg" loading="lazy" alt="演出後的 LINE 回饋訊息"></a>
+              <figcaption><strong>演出後的鼓勵</strong></figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="event-panel" role="tabpanel" id="parent-day" aria-labelledby="tab-parent-day" hidden>
+          <h3>家長日活動</h3>
+          <div class="memory-photos key-photo-gallery" data-event-gallery>
+            <figure class="memory-photo">
+              <a href="assets/parent-day-board.png"><img src="assets/parent-day-board.png" loading="lazy" alt="家長日黑板上的三明治說說法與紙藝圖案"></a>
+              <figcaption><strong>三明治說說法</strong></figcaption>
+            </figure>
+            <figure class="memory-photo">
+              <a href="assets/parent-day-hearts.png"><img src="assets/parent-day-hearts.png" loading="lazy" alt="貼在一起的彩色愛心留言卡"></a>
+              <figcaption><strong>愛心留言卡</strong></figcaption>
+            </figure>
+            <figure class="memory-photo">
+              <a href="assets/parent-day-notes.png"><img src="assets/parent-day-notes.png" loading="lazy" alt="家長日展示的手寫留言小卡，姓名已遮蔽"></a>
+              <figcaption><strong>手寫留言小卡</strong></figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <section class="memory-block" aria-labelledby="memory-heading">
+          <h2 id="memory-heading">創造「只有我們懂」的班級獨家記憶</h2>
+          <div class="memory-photos">
+          <figure class="memory-photo">
+            <svg viewBox="0 0 240 150" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="240" height="150" fill="#e7e1ee"/>
+              <path fill="#668776" d="M120 17 69 82h27l-42 42h132l-42-42h27z"/><path stroke="#855d53" stroke-width="9" d="M120 123v16"/><path fill="#ffe29a" d="m120 8 4 10 11 1-8 7 3 10-10-5-10 5 3-10-8-7 11-1z"/><circle fill="#e8a2a8" cx="105" cy="71" r="6"/><circle fill="#ffe29a" cx="135" cy="85" r="6"/><circle fill="#e8a2a8" cx="88" cy="108" r="6"/><circle fill="#ffe29a" cx="142" cy="111" r="6"/>
+            </svg>
+            <figcaption><strong>聖誕活動</strong><span>全班一起掛上親手做的星星。</span></figcaption>
+          </figure>
+          <figure class="memory-photo">
+            <svg viewBox="0 0 240 150" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="240" height="150" fill="#e2a69f"/>
+              <path stroke="#fff" stroke-width="3" d="M0 112h240M0 135h240"/><circle fill="#986758" cx="76" cy="48" r="13"/><circle fill="#986758" cx="165" cy="38" r="13"/><path stroke="#6d627f" stroke-width="11" fill="none" d="m79 65 12 28-23 30m23-30 32 15m-44-43 30 12 19-12m37-9 6 34-19 31m19-31 35 12m-41-46-28 11"/><path stroke="#f3c669" stroke-width="6" d="m123 70 17-15"/>
+            </svg>
+            <figcaption><strong>大隊接力</strong><span>交棒前，先喊出下一棒的名字。</span></figcaption>
+          </figure>
+          <figure class="memory-photo">
+            <svg viewBox="0 0 240 150" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="240" height="150" fill="#eee1be"/>
+              <path stroke="#8b6e9b" stroke-width="4" fill="none" d="M78 78C31 10 211 0 163 78"/><circle fill="#a67562" cx="120" cy="51" r="14"/><path stroke="#6c857c" stroke-width="10" fill="none" d="M120 69v36m0-31L78 78m42-4 43 4m-43 25-18 20m18-20 18 20"/><ellipse fill="#fff" opacity=".65" cx="120" cy="139" rx="45" ry="4"/>
+            </svg>
+            <figcaption><strong>跳繩</strong><span>全班一起數，記住第一次跳成功的那一刻。</span></figcaption>
+          </figure>
+          <figure class="memory-photo">
+            <svg viewBox="0 0 240 150" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="240" height="150" fill="#dfedea"/>
+              <circle fill="#ffe19c" cx="181" cy="31" r="16"/><path fill="#91b1a5" d="m0 123 68-78 46 49 29-35 97 64v27H0z"/><path fill="#547e72" d="m0 135 84-53 59 31 97-29v66H0z"/><path fill="#ecd5ac" d="M106 150q48-16 39-30t16-17q-19 12 3 21t-9 26z"/><path stroke="#755856" stroke-width="4" d="M44 104V64"/><path fill="#e3a3a7" d="M46 64h29L46 81z"/>
+            </svg>
+            <figcaption><strong>戶外教學</strong><span>把途中最意外的發現，畫進同一張地圖。</span></figcaption>
+          </figure>
+          <figure class="memory-photo">
+            <svg viewBox="0 0 240 150" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="240" height="150" fill="#f2dde3"/>
+              <ellipse fill="#fff9ed" cx="122" cy="87" rx="72" ry="50"/><ellipse fill="#e9c399" cx="122" cy="87" rx="54" ry="35"/><circle fill="#c97c6d" cx="96" cy="77" r="9"/><circle fill="#c97c6d" cx="141" cy="94" r="10"/><circle fill="#c97c6d" cx="126" cy="67" r="7"/><path stroke="#688976" stroke-width="5" d="m108 97 13-8m24-12 11 5m-44-15-7-5"/><path stroke="#8c7088" stroke-width="4" d="M27 55v65m-6-65v19h12V55m174 0v65m0-65q-12 13 0 32"/>
+            </svg>
+            <figcaption><strong>美食 DIY</strong><span>一起替全班做出的料理取一個名字。</span></figcaption>
+          </figure>
+          </div>
+        </section>
+
+        <div class="grade-block">
+          <p class="section-kicker">DEVELOPMENTAL DIFFERENCES</p><h2>同一場活動，年段不同就要換一種帶法</h2>
+          <div class="grade-grid">
+            <article><p class="tag">低年級｜一起做</p><h3>老師搭鷹架</h3><p>規則簡單具象，不強調輸贏，多用牽手、擊掌和全班動作建立安全感。</p><div class="example"><b>例：</b>接力先不比速度，比每一棒都喊出下一棒名字並成功交棒。</div></article>
+            <article><p class="tag">中年級｜互相幫</p><h3>建立共同規則</h3><p>先說清楚公平原則，設計正向互依任務，示範具體鼓勵句型。</p><div class="example"><b>例：</b>節慶布置採小組接力，上一組完成，下一組才能接手。</div></article>
+            <article><p class="tag">高年級｜自己決定</p><h3>老師退居幕後</h3><p>把主導權交給學生，以顧問身分守住安全與底線，讓創意成為班級認同。</p><div class="example"><b>例：</b>由學生主持戰術會議，自主排棒次、設計班呼與分工。</div></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section action-section" id="action">
+      <div class="shell action-grid">
+        <div><p class="section-kicker">ONE SMALL ACTION</p><h2>明天，先做一個小改變</h2><p>從日常相處或接下來的班級活動中，選出明天就能開始做的事。</p></div>
+        <div class="action-card">
+          <fieldset class="action-options">
+            <legend>我想嘗試的微行動（可複選）</legend>
+            <label><input type="checkbox" name="micro-action"><span>在教室門口叫出一位學生的名字，微笑問候。</span></label>
+            <label><input type="checkbox" name="micro-action"><span>主動找一位平常較少發言的孩子聊聊近況。</span></label>
+            <label><input type="checkbox" name="micro-action"><span>用「事實＋影響」具體肯定一位孩子。</span></label>
+            <label><input type="checkbox" name="micro-action"><span>提醒孩子改正行為後，找機會和他一起想下次的做法。</span></label>
+            <label><input type="checkbox" name="micro-action"><span>用天氣圖示讓孩子自願分享今天的心情。</span></label>
+            <label><input type="checkbox" name="micro-action"><span>邀請兩位孩子說出今天收到的具體幫助。</span></label>
+            <label><input type="checkbox" name="micro-action"><span>設定一項全班共同目標，練習用友善的話互相提醒。</span></label>
+            <label><input type="checkbox" name="micro-action"><span>為下一場班級活動安排每個孩子都能參與的任務。</span></label>
+            <label><input type="checkbox" name="micro-action"><span>和全班演練接力有人掉棒時，可以怎麼支持他。</span></label>
+            <label><input type="checkbox" name="micro-action"><span>請全班為語文競賽選手練習給兩個優點和一個建議。</span></label>
+          </fieldset>
+          <button class="primary-button" id="copy-action" type="button">複製勾選的微行動</button>
+          <textarea id="action-copy-text" rows="4" aria-label="勾選的微行動，可手動複製" readonly hidden></textarea>
+          <p class="copy-status" id="copy-status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing star-closing" aria-labelledby="star-closing-title">
+      <div class="shell narrow">
+        <h2 id="star-closing-title">每個孩子都是一顆星</h2>
+        <p>每個孩子都以自己的方式發光。當大家願意互相靠近、彼此支持，一顆顆星就連成了星座。那是全班合力畫出的圖像，也是只有我們才懂的班級記憶。</p>
+        <div class="class-constellation" aria-label="班級星座">
+          <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <line x1="50" y1="28" x2="34" y2="14" visibility="hidden"/>
+            <line x1="34" y1="14" x2="19" y2="20" visibility="hidden"/>
+            <line x1="19" y1="20" x2="13" y2="40" visibility="hidden"/>
+            <line x1="13" y1="40" x2="23" y2="58" visibility="hidden"/>
+            <line x1="23" y1="58" x2="50" y2="84" visibility="hidden"/>
+            <line x1="50" y1="84" x2="77" y2="58" visibility="hidden"/>
+            <line x1="77" y1="58" x2="87" y2="40" visibility="hidden"/>
+            <line x1="87" y1="40" x2="81" y2="20" visibility="hidden"/>
+            <line x1="81" y1="20" x2="66" y2="14" visibility="hidden"/>
+            <line x1="66" y1="14" x2="50" y2="28" visibility="hidden"/>
+          </svg>
+          <button type="button" style="--x:50%;--y:28%" aria-label="星星 1" aria-pressed="false">✦</button>
+          <button type="button" style="--x:34%;--y:14%" aria-label="星星 2" aria-pressed="false">✦</button>
+          <button type="button" style="--x:19%;--y:20%" aria-label="星星 3" aria-pressed="false">✦</button>
+          <button type="button" style="--x:13%;--y:40%" aria-label="星星 4" aria-pressed="false">✦</button>
+          <button type="button" style="--x:23%;--y:58%" aria-label="星星 5" aria-pressed="false">✦</button>
+          <button type="button" style="--x:50%;--y:84%" aria-label="星星 6" aria-pressed="false">✦</button>
+          <button type="button" style="--x:77%;--y:58%" aria-label="星星 7" aria-pressed="false">✦</button>
+          <button type="button" style="--x:87%;--y:40%" aria-label="星星 8" aria-pressed="false">✦</button>
+          <button type="button" style="--x:81%;--y:20%" aria-label="星星 9" aria-pressed="false">✦</button>
+          <button type="button" style="--x:66%;--y:14%" aria-label="星星 10" aria-pressed="false">✦</button>
+        </div>
+        <p id="constellation-status" aria-live="polite">點亮星星，看看全班合力畫出的星座。</p>
+        <a href="#top">回到頁首</a>
+      </div>
+    </section>
+  </main>
+  <footer><div class="shell"><span>班級經營關鍵力｜凝聚情感的連結力</span><span>佳釧老師</span></div></footer>
+  <svg id="reading-ink" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+  <details class="floating-tool reading-tool" id="reading-tool">
+    <summary aria-label="展開或收合閱讀劃記"><span aria-hidden="true">✎</span>劃記</summary>
+    <div class="tool-panel">
+      <div class="tool-heading"><strong>✎ 閱讀劃記</strong><button type="button" data-close-tool aria-label="收合閱讀劃記">‹</button></div>
+      <button type="button" data-ink="off" aria-pressed="true">瀏覽</button>
+      <button type="button" data-ink="highlight" aria-pressed="false">螢光筆</button>
+      <button type="button" data-ink="erase" aria-pressed="false">橡皮擦</button>
+      <div class="ink-colors" role="group" aria-label="螢光筆顏色">
+        <button type="button" data-color="#eacc62" aria-label="黃色" aria-pressed="true"></button>
+        <button type="button" data-color="#dca2ae" aria-label="粉色" aria-pressed="false"></button>
+        <button type="button" data-color="#9cb7d8" aria-label="藍色" aria-pressed="false"></button>
+        <button type="button" data-color="#a6c6ab" aria-label="綠色" aria-pressed="false"></button>
+        <button type="button" data-color="#b5a2ce" aria-label="紫色" aria-pressed="false"></button>
+      </div>
+      <label class="ink-width">筆寬 <input id="ink-width" type="range" min="5" max="42" value="20"></label>
+      <button type="button" id="clear-ink">一鍵清除所有劃記</button>
+      <p class="tool-note">選螢光筆即可劃記，瀏覽可操作網頁。劃記暫留本頁，重新整理即清除。</p>
+    </div>
+  </details>
+  <details class="floating-tool timer-tool" id="timer-tool">
+    <summary aria-label="展開或收合倒數計時器"><span aria-hidden="true">◷</span><span id="timer-preview">計時</span></summary>
+    <div class="tool-panel">
+      <div class="tool-heading"><strong>✿ 課堂小時光 ✿</strong><button type="button" data-close-tool aria-label="收合計時器">›</button></div>
+      <div id="timer-display" role="timer">05:00</div>
+      <div class="timer-settings">
+        <label><input id="timer-min" aria-label="分鐘" type="number" min="0" max="99" value="5"> 分</label>
+        <label><input id="timer-sec" aria-label="秒數" type="number" min="0" max="59" value="0"> 秒</label>
+      </div>
+      <div><button type="button" id="timer-start">開始</button> <button type="button" id="timer-reset">重設</button></div>
+      <div><button type="button" id="timer-full">全螢幕</button> <label>配色 <input id="timer-color" type="color" value="#b5c29f"></label></div>
+      <div><button type="button" id="timer-sound" aria-pressed="true">♪ 提示音開啟</button></div>
+      <div><button type="button" id="timer-smaller" aria-label="縮小計時器">縮小</button> <button type="button" id="timer-larger" aria-label="放大計時器">放大</button></div>
+      <div class="tool-note">最後 10 秒變色並提示</div>
+      <span id="timer-status" class="tool-status" role="status"></span>
+    </div>
+  </details>
+  <dialog id="event-photo-view" aria-label="放大照片">
+    <button type="button" aria-label="關閉照片">關閉 ×</button>
+    <img alt="">
+  </dialog>
+  <script src="script.js"></script>
+  <script src="classroom-tools.js"></script>
+</body>
+</html>
