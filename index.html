@@ -46,6 +46,65 @@
       </div>
     </section>
 
+    <section class="section" id="teacher-quadrant" aria-labelledby="teacher-quadrant-heading">
+      <div class="shell">
+        <h2 id="teacher-quadrant-heading">國小導師的時間管理四象限</h2>
+        <p>把工作卡拖進象限，也可以先點選卡片，再按象限內的「放到這裡」。情境或期限改變時，同一件事也可能需要換位置。</p>
+        <div class="teacher-quadrant-board">
+          <div class="teacher-quadrant-pool">
+            <h3>待分類工作</h3>
+            <div class="teacher-task-list" id="teacher-task-pool">
+              <button type="button" class="teacher-task" draggable="true" aria-pressed="false">準備下週課程</button>
+              <button type="button" class="teacher-task" draggable="true" aria-pressed="false">每週教學省思</button>
+              <button type="button" class="teacher-task" draggable="true" aria-pressed="false">建立師生關係</button>
+              <button type="button" class="teacher-task" draggable="true" aria-pressed="false">規劃閱讀活動</button>
+              <button type="button" class="teacher-task" draggable="true" aria-pressed="false">處理學生受傷</button>
+              <button type="button" class="teacher-task" draggable="true" aria-pressed="false">調解學生衝突</button>
+              <button type="button" class="teacher-task" draggable="true" aria-pressed="false">調整今日課程</button>
+              <button type="button" class="teacher-task" draggable="true" aria-pressed="false">作業批改</button>
+              <button type="button" class="teacher-task" draggable="true" aria-pressed="false">回覆會議室位置</button>
+              <button type="button" class="teacher-task" draggable="true" aria-pressed="false">轉傳到期提醒</button>
+              <button type="button" class="teacher-task" draggable="true" aria-pressed="false">填寫到期表單</button>
+              <button type="button" class="teacher-task" draggable="true" aria-pressed="false">瀏覽廣告信件</button>
+              <button type="button" class="teacher-task" draggable="true" aria-pressed="false">反覆刷群組訊息</button>
+              <button type="button" class="teacher-task" draggable="true" aria-pressed="false">反覆微調表格</button>
+            </div>
+          </div>
+          <div class="teacher-quadrant-grid">
+            <div class="teacher-axis teacher-axis-y" aria-hidden="true"><span>重要</span><span>不重要</span></div>
+            <div class="teacher-axis teacher-axis-x" aria-hidden="true"><span>不緊急</span><span>緊急</span></div>
+            <section class="teacher-zone">
+              <h3>重要但不緊急</h3>
+              <button class="teacher-place" type="button" aria-label="放到重要但不緊急">放到這裡</button>
+              <div class="teacher-task-list"></div>
+            </section>
+            <section class="teacher-zone">
+              <h3>重要又緊急</h3>
+              <button class="teacher-place" type="button" aria-label="放到重要又緊急">放到這裡</button>
+              <div class="teacher-task-list"></div>
+            </section>
+            <section class="teacher-zone">
+              <h3>不重要也不緊急</h3>
+              <button class="teacher-place" type="button" aria-label="放到不重要也不緊急">放到這裡</button>
+              <div class="teacher-task-list"></div>
+            </section>
+            <section class="teacher-zone">
+              <h3>緊急但不重要</h3>
+              <button class="teacher-place" type="button" aria-label="放到緊急但不重要">放到這裡</button>
+              <div class="teacher-task-list"></div>
+            </section>
+          </div>
+          <div class="teacher-quadrant-controls">
+            <button type="button" id="teacher-auto-classify">一鍵分類</button>
+            <button type="button" id="teacher-unplace">移回待分類</button>
+            <button type="button" id="teacher-reset">重新分類</button>
+          </div>
+          <p id="teacher-quadrant-status" role="status">請選擇或拖曳一張工作卡。</p>
+        </div>
+        <p>想一想：關心孩子、建立關係，在平常屬於哪個象限？遇到孩子情緒激動或受傷時，又會放在哪裡？</p>
+      </div>
+    </section>
+
     <section class="section account-section" id="account">
       <div class="shell">
         <div class="section-heading"><div><p class="section-kicker">EMOTIONAL BANK ACCOUNT</p><h2>把關心，存進情感帳戶</h2></div><p>點選一枚金幣，看看日常小行動如何累積信任。全部投入後，會解鎖一則班級提醒。</p></div>
@@ -520,6 +579,7 @@
     <img alt="">
   </dialog>
   <script src="script.js"></script>
+  <script src="teacher-quadrant.js"></script>
   <script src="classroom-tools.js"></script>
 </body>
 </html>

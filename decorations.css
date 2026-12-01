@@ -587,3 +587,41 @@ body { position: relative; }
   background: #e6eee3;
   color: #354c3b;
 }
+.teacher-quadrant-board { padding: clamp(.65rem, 3vw, 1.5rem); border-radius: 18px; background: #fff; }
+.teacher-quadrant-pool { padding: .65rem; background: #f5f2f6; border-radius: 12px; }
+.teacher-quadrant-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; margin-block: .85rem; }
+.teacher-zone { border-radius: 12px; padding: clamp(.5rem, 2vw, 1rem); min-height: 7.5rem; background: #e8eee4; }
+.teacher-zone:nth-child(2) { background: #f3e3e0; }
+.teacher-zone:nth-child(3) { background: #e7ebf2; }
+.teacher-zone:nth-child(4) { background: #f3ebda; }
+.teacher-quadrant-board h3 { margin: 0 0 .4rem; font-family: var(--serif); font-size: clamp(1rem, 2.2vw, 1.3rem); }
+.teacher-task-list, .teacher-quadrant-controls { display: flex; flex-wrap: wrap; gap: .45rem; }
+.teacher-zone .teacher-task-list { margin-top: .5rem; }
+.teacher-quadrant-board button { max-width: 100%; overflow-wrap: anywhere; border: 1px solid #837d8d; background: white; color: #302a3b; border-radius: 8px; padding: .3rem .55rem; cursor: pointer; font-size: .88rem; }
+.teacher-quadrant-board .teacher-task { cursor: grab; text-align: start; }
+.teacher-task[aria-pressed="true"] { outline: 2px solid #554c65; background: #ece6f2; }
+.teacher-quadrant-board .teacher-quadrant-grid {
+  position: relative;
+  grid-auto-rows: 1fr;
+  gap: 2rem .8rem;
+  margin: .85rem 0;
+  padding: 2rem 0;
+}
+.teacher-axis { position: absolute; color: #43394d; pointer-events: none; font-size: .78rem; font-weight: 800; }
+.teacher-axis-x {
+  inset: 50% 0 auto;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat;
+}
+.teacher-axis-y { inset: 0 auto 0 50%; width: 2px; background: currentColor; }
+.teacher-axis span { background: #fff; padding-inline: .25rem; white-space: nowrap; }
+.teacher-axis-x span:first-child::before { content: "← "; }
+.teacher-axis-x span:last-child::after { content: " →"; }
+.teacher-axis-y span { position: absolute; left: 50%; transform: translateX(-50%); }
+.teacher-axis-y span:first-child { top: 0; }
+.teacher-axis-y span:last-child { bottom: 0; }
+.teacher-axis-y span:first-child::before { content: "↑ "; }
+.teacher-axis-y span:last-child::before { content: "↓ "; }
